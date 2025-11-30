@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery with Lightbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Image Gallery</h1>
+  <div class="gallery">
+    <!-- Add 9 images -->
+    <img src="https://th.bing.com/th/id/OIP.EFiKzcphZjhW0XBOU1R47AHaEz?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" height="150px" alt="Image 1" />
+    <img src="https://tse3.mm.bing.net/th/id/OIP.fQTwASopRbRRFpfzmOb8iQHaEK?w=626&h=352&rs=1&pid=ImgDetMain&o=7&rm=3" width="100px" height="150px" alt="Image 2" />
+    <img src="https://img.freepik.com/premium-vector/futuristic-city-vector-landscape-advanced-futuristic-tools-high-tech-twilight-city-buildings_737376-20.jpg?w=826"height="150px" alt="Image 3" />
+    <img src="https://th.bing.com/th/id/OIP.Nh16snzvMEHWYShtwNxY9wHaDt?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" width="100px" height="150px"alt="Image 4" />
+    <img src="https://img.freepik.com/premium-vector/cute-beaver-building-gradient-illustration-white-background_507704-11814.jpg" width="100px" height="150px"alt="Image 5" />
+    <img src="https://img.freepik.com/premium-vector/futuristic-city-vector-landscape-advanced-futuristic-tools-high-tech-twilight-city-buildings_737376-20.jpg?w=826" width="100px" height="150px" alt="Image 6" />
+    <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/256798384/original/7f145497749314482d0a9c4d6be20e33d0fba3ca/do-a-good-3d-models-and-characters.png"height="150px" alt="Image 7" />
+    <img src="https://tse3.mm.bing.net/th/id/OIP.K6rQAYSy0Zq5krNBg7ofsgHaFk?w=700&h=526&rs=1&pid=ImgDetMain&o=7&rm=3" height="150px" alt="Image 8" />
+    <img src="https://img.freepik.com/premium-photo/ux-design-3d-visual-created-with-generative-ai-technology_313218-2017.jpg" height="150px" alt="Image 9" />
+  </div>
+
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" id="closeBtn">&times;</span>
+    <img class="lightbox-img" id="lightboxImg" />
+    <div class="nav">
+      <span class="prev" id="prevBtn">&#10094;</span>
+      <span class="next" id="nextBtn">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="image.js"></script>
+</body>
+</html>
